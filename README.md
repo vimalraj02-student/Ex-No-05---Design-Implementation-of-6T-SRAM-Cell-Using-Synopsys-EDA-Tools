@@ -41,7 +41,7 @@ The aim is to design and implement a 6T SRAM (Static Random-Access Memory) cell 
     Run the simulation and verify the simulation results.
 
 
-## Circuit Diagram
+## Circuit Diagram :
 
 <img width="579" height="442" alt="WhatsApp Image 2026-08-06 at 14 28 41" src="https://github.com/user-attachments/assets/65e51932-9284-40b2-b41a-a7cb47aee9d9" />
 
